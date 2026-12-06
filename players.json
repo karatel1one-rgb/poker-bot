@@ -4,29 +4,29 @@
     "points": 72,
     "money": 4002,
     "wins": 4,
-    "games": 38
+    "games": 40
   },
   "Vadya": {
     "points": 187,
     "money": 12358,
     "wins": 11,
-    "games": 49
+    "games": 51
   },
   "Bars": {
-    "points": 123,
-    "money": 8680,
-    "wins": 8,
-    "games": 53
+    "points": 135,
+    "money": 9310,
+    "wins": 9,
+    "games": 55
   },
   "Tokar": {
-    "points": 118,
-    "money": 8069,
-    "wins": 7,
-    "games": 35
+    "points": 128,
+    "money": 9434,
+    "wins": 8,
+    "games": 37
   },
   "Vouchik": {
-    "points": 224,
-    "money": 16285,
+    "points": 229,
+    "money": 16870,
     "wins": 16,
     "games": 51
   },
@@ -34,25 +34,25 @@
     "points": 89,
     "money": 4499,
     "wins": 5,
-    "games": 33
+    "games": 34
   },
   "Riben": {
     "points": 51,
     "money": 2741,
     "wins": 2,
-    "games": 41
+    "games": 43
   },
   "Chubasya": {
     "points": 70,
     "money": 3015,
     "wins": 1,
-    "games": 48
+    "games": 50
   },
   "Truba": {
-    "points": 21,
-    "money": 1315,
+    "points": 26,
+    "money": 958,
     "wins": 1,
-    "games": 19
+    "games": 21
   },
   "Danya": {
     "points": 6,
@@ -64,7 +64,7 @@
     "points": 55,
     "money": 3355,
     "wins": 1,
-    "games": 46
+    "games": 48
   },
   "Vitya_Vouchik": {
     "points": 3,
@@ -73,10 +73,10 @@
     "games": 5
   },
   "Sasha": {
-    "points": 13,
+    "points": 16,
     "money": 840,
     "wins": 1,
-    "games": 2
+    "games": 3
   },
   "Misha": {
     "points": 10,
@@ -85,9 +85,9 @@
     "games": 1
   },
   "Olya": {
-    "points": 3,
+    "points": 6,
     "money": 0,
     "wins": 0,
-    "games": 1
+    "games": 3
   }
 }
